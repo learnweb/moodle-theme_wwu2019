@@ -1190,7 +1190,7 @@ class core_renderer extends \core_renderer {
      * @throws \coding_exception
      * @throws \dml_exception
      */
-    private function matomo_trackurl() {
+    private function matomo_document_title() {
         global $DB;
         $pageinfo = get_context_info_array($this->page->context->id);
         $trackurl = '';
@@ -1263,7 +1263,7 @@ class core_renderer extends \core_renderer {
             }
 
             if ($cleanurl) {
-                $title = json_encode($this->matomo_trackurl(), JSON_HEX_TAG | JSON_HEX_APOS
+                $title = json_encode($this->matomo_document_title(), JSON_HEX_TAG | JSON_HEX_APOS
                     | JSON_HEX_QUOT | JSON_HEX_AMP | JSON_UNESCAPED_UNICODE | JSON_INVALID_UTF8_SUBSTITUTE);
                 $doctitle = PHP_EOL . "_paq.push(['setDocumentTitle', " . $title . "]);";
             } else {
