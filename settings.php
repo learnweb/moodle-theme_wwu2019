@@ -63,7 +63,7 @@ if ($ADMIN->fulltree) {
 
     $setting = new admin_setting_configtext('theme_wwu2019/matomo_siteid',
         get_string('matomo_siteid', 'theme_wwu2019'),
-        get_string('matomo_siteid_desc', 'theme_wwu2019'), '');
+        get_string('matomo_siteid_desc', 'theme_wwu2019'), '', PARAM_INT);
     $page->add($setting);
 
     // Alerts.
